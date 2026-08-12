@@ -1,0 +1,5 @@
+{
+    "python.analysis.extraPaths": [
+        "./_init_.py files"
+    ]
+}

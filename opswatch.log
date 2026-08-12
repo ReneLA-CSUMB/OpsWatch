@@ -1,0 +1,673 @@
+2026-08-11 13:44:59,610 | INFO | OpsWatch started
+2026-08-11 13:45:00,611 | INFO | CPU: 50.5% | Memory: 84.0% | Disk: 71.9%
+2026-08-11 13:45:05,901 | INFO | OpsWatch stopped
+2026-08-11 13:45:13,414 | INFO | OpsWatch started
+2026-08-11 13:45:14,416 | INFO | CPU: 38.8% | Memory: 84.1% | Disk: 71.9%
+2026-08-11 13:45:14,417 | WARNING | OPENED | high_cpu | host=FoxTower-MkI | value=38.8% | threshold=8% | severity=warning | id=46f08ddf-7fc5-4776-abe9-17b6693af45c
+2026-08-11 13:45:25,435 | INFO | CPU: 40.6% | Memory: 84.0% | Disk: 71.9%
+2026-08-11 13:45:25,436 | INFO | ACTIVE | high_cpu | value=40.6% | occurrences=2 | id=46f08ddf-7fc5-4776-abe9-17b6693af45c
+2026-08-11 13:45:32,217 | INFO | OpsWatch stopped
+2026-08-11 13:45:38,276 | INFO | OpsWatch started
+2026-08-11 13:45:38,276 | INFO | Restored 1 open incident(s) from database
+2026-08-11 13:45:39,277 | INFO | CPU: 39.2% | Memory: 84.4% | Disk: 71.9%
+2026-08-11 13:45:39,277 | INFO | ACTIVE | high_cpu | value=39.2% | occurrences=3 | id=46f08ddf-7fc5-4776-abe9-17b6693af45c
+2026-08-11 13:45:50,289 | INFO | CPU: 45.6% | Memory: 84.7% | Disk: 71.9%
+2026-08-11 13:45:50,290 | INFO | ACTIVE | high_cpu | value=45.6% | occurrences=4 | id=46f08ddf-7fc5-4776-abe9-17b6693af45c
+2026-08-11 13:46:01,302 | INFO | CPU: 39.5% | Memory: 84.9% | Disk: 71.9%
+2026-08-11 13:46:01,302 | INFO | ACTIVE | high_cpu | value=39.5% | occurrences=5 | id=46f08ddf-7fc5-4776-abe9-17b6693af45c
+2026-08-11 13:46:01,734 | INFO | OpsWatch stopped
+2026-08-11 13:46:15,341 | INFO | OpsWatch started
+2026-08-11 13:46:15,341 | INFO | Restored 1 open incident(s) from database
+2026-08-11 13:46:16,342 | INFO | CPU: 48.4% | Memory: 85.0% | Disk: 71.9%
+2026-08-11 13:46:16,343 | WARNING | OPENED | high_memory | host=FoxTower-MkI | value=85.0% | threshold=85% | severity=warning | id=b78ccfbe-ed65-4f67-8dd5-1bd043cd567d
+2026-08-11 13:46:16,354 | INFO | RESOLVED | high_cpu | occurrences=5 | id=46f08ddf-7fc5-4776-abe9-17b6693af45c
+2026-08-11 13:46:27,366 | INFO | CPU: 36.9% | Memory: 85.3% | Disk: 71.9%
+2026-08-11 13:46:27,367 | INFO | ACTIVE | high_memory | value=85.3% | occurrences=2 | id=b78ccfbe-ed65-4f67-8dd5-1bd043cd567d
+2026-08-11 13:46:38,379 | INFO | CPU: 44.7% | Memory: 85.4% | Disk: 71.9%
+2026-08-11 13:46:38,379 | INFO | ACTIVE | high_memory | value=85.4% | occurrences=3 | id=b78ccfbe-ed65-4f67-8dd5-1bd043cd567d
+2026-08-11 13:46:49,394 | INFO | CPU: 40.1% | Memory: 85.7% | Disk: 71.9%
+2026-08-11 13:46:49,394 | INFO | ACTIVE | high_memory | value=85.7% | occurrences=4 | id=b78ccfbe-ed65-4f67-8dd5-1bd043cd567d
+2026-08-11 13:46:54,898 | INFO | OpsWatch stopped
+2026-08-11 13:47:18,990 | INFO | OpsWatch started
+2026-08-11 13:47:18,990 | INFO | Restored 1 open incident(s) from database
+2026-08-11 13:47:19,992 | INFO | CPU: 46.3% | Memory: 80.6% | Disk: 71.9%
+2026-08-11 13:47:19,992 | INFO | RESOLVED | high_memory | occurrences=4 | id=b78ccfbe-ed65-4f67-8dd5-1bd043cd567d
+2026-08-11 13:47:31,007 | INFO | CPU: 38.6% | Memory: 80.7% | Disk: 71.9%
+2026-08-11 13:47:32,850 | INFO | OpsWatch stopped
+2026-08-11 14:12:33,020 | INFO | OpsWatch started
+2026-08-11 14:12:34,021 | INFO | CPU: 40.9% | Memory: 84.1% | Disk: 71.9%
+2026-08-11 14:12:34,021 | WARNING | OPENED | high_cpu | host=FoxTower-MkI | value=40.9% | threshold=8% | severity=warning | id=6382d77b-d5c2-4f91-9201-88bd6421dcb1
+2026-08-11 14:12:45,034 | INFO | CPU: 37.0% | Memory: 84.3% | Disk: 71.9%
+2026-08-11 14:12:45,034 | INFO | ACTIVE | high_cpu | value=37.0% | occurrences=2 | id=6382d77b-d5c2-4f91-9201-88bd6421dcb1
+2026-08-11 14:12:56,049 | INFO | CPU: 40.4% | Memory: 84.5% | Disk: 71.9%
+2026-08-11 14:12:56,050 | INFO | ACTIVE | high_cpu | value=40.4% | occurrences=3 | id=6382d77b-d5c2-4f91-9201-88bd6421dcb1
+2026-08-11 14:12:58,823 | INFO | OpsWatch stopped
+2026-08-11 14:13:22,084 | INFO | OpsWatch started
+2026-08-11 14:13:22,084 | INFO | Restored 1 open incident(s) from database
+2026-08-11 14:13:23,086 | INFO | CPU: 53.5% | Memory: 85.2% | Disk: 71.9%
+2026-08-11 14:13:23,087 | INFO | ACTIVE | high_cpu | value=53.5% | occurrences=4 | id=6382d77b-d5c2-4f91-9201-88bd6421dcb1
+2026-08-11 14:13:34,101 | INFO | CPU: 52.7% | Memory: 85.7% | Disk: 71.9%
+2026-08-11 14:13:34,102 | INFO | ACTIVE | high_cpu | value=52.7% | occurrences=5 | id=6382d77b-d5c2-4f91-9201-88bd6421dcb1
+2026-08-11 14:13:45,118 | INFO | CPU: 43.2% | Memory: 86.0% | Disk: 71.9%
+2026-08-11 14:13:45,118 | INFO | ACTIVE | high_cpu | value=43.2% | occurrences=6 | id=6382d77b-d5c2-4f91-9201-88bd6421dcb1
+2026-08-11 14:13:56,135 | INFO | CPU: 40.1% | Memory: 86.2% | Disk: 71.9%
+2026-08-11 14:13:56,135 | INFO | ACTIVE | high_cpu | value=40.1% | occurrences=7 | id=6382d77b-d5c2-4f91-9201-88bd6421dcb1
+2026-08-11 14:14:07,151 | INFO | CPU: 46.8% | Memory: 86.4% | Disk: 71.9%
+2026-08-11 14:14:07,151 | INFO | ACTIVE | high_cpu | value=46.8% | occurrences=8 | id=6382d77b-d5c2-4f91-9201-88bd6421dcb1
+2026-08-11 14:14:18,166 | INFO | CPU: 42.6% | Memory: 86.3% | Disk: 71.9%
+2026-08-11 14:14:18,167 | INFO | ACTIVE | high_cpu | value=42.6% | occurrences=9 | id=6382d77b-d5c2-4f91-9201-88bd6421dcb1
+2026-08-11 14:14:24,961 | INFO | OpsWatch stopped
+2026-08-11 14:14:37,927 | INFO | OpsWatch started
+2026-08-11 14:14:37,927 | INFO | Restored 1 open incident(s) from database
+2026-08-11 14:14:38,929 | INFO | CPU: 47.3% | Memory: 86.9% | Disk: 71.9%
+2026-08-11 14:14:38,929 | INFO | RESOLVED | high_cpu | occurrences=9 | id=6382d77b-d5c2-4f91-9201-88bd6421dcb1
+2026-08-11 14:14:49,942 | INFO | CPU: 37.2% | Memory: 87.0% | Disk: 71.9%
+2026-08-11 14:15:00,943 | INFO | CPU: 37.8% | Memory: 87.2% | Disk: 71.9%
+2026-08-11 14:15:11,945 | INFO | CPU: 50.8% | Memory: 87.6% | Disk: 71.9%
+2026-08-11 14:15:22,947 | INFO | CPU: 41.9% | Memory: 87.5% | Disk: 71.9%
+2026-08-11 14:15:33,949 | INFO | CPU: 44.0% | Memory: 87.4% | Disk: 71.9%
+2026-08-11 14:15:35,269 | INFO | OpsWatch stopped
+2026-08-11 14:24:29,413 | INFO | OpsWatch started
+2026-08-11 14:24:30,414 | INFO | CPU: 46.1% | Memory: 88.5% | Disk: 71.9%
+2026-08-11 14:24:30,414 | WARNING | OPENED | high_memory | host=FoxTower-MkI | value=88.5% | threshold=85% | severity=warning | id=ef632e41-95af-46e0-a617-ff7c7c95a536
+2026-08-11 14:24:33,252 | INFO | OpsWatch stopped
+2026-08-11 14:24:52,665 | INFO | OpsWatch started
+2026-08-11 14:24:52,666 | INFO | Restored 1 open incident(s) from database
+2026-08-11 14:24:53,667 | INFO | CPU: 43.7% | Memory: 89.0% | Disk: 71.9%
+2026-08-11 14:24:53,704 | WARNING | OPENED | process_missing | host=FoxTower-MkI | process=demo_service.py | severity=warning | id=203ea56e-139d-4956-b82c-9ff8c20e7474
+2026-08-11 14:24:53,717 | INFO | ACTIVE | high_memory | host=FoxTower-MkI | value=89.0% | threshold=85.0% | occurrences=2 | id=ef632e41-95af-46e0-a617-ff7c7c95a536
+2026-08-11 14:25:04,731 | INFO | CPU: 41.4% | Memory: 89.2% | Disk: 71.9%
+2026-08-11 14:25:04,752 | INFO | ACTIVE | high_memory | host=FoxTower-MkI | value=89.2% | threshold=85.0% | occurrences=3 | id=ef632e41-95af-46e0-a617-ff7c7c95a536
+2026-08-11 14:25:04,766 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=2 | id=203ea56e-139d-4956-b82c-9ff8c20e7474
+2026-08-11 14:25:15,779 | INFO | CPU: 39.7% | Memory: 89.4% | Disk: 71.9%
+2026-08-11 14:25:15,798 | INFO | ACTIVE | high_memory | host=FoxTower-MkI | value=89.4% | threshold=85.0% | occurrences=4 | id=ef632e41-95af-46e0-a617-ff7c7c95a536
+2026-08-11 14:25:15,814 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=3 | id=203ea56e-139d-4956-b82c-9ff8c20e7474
+2026-08-11 14:25:26,828 | INFO | CPU: 40.6% | Memory: 89.6% | Disk: 71.9%
+2026-08-11 14:25:26,853 | INFO | ACTIVE | high_memory | host=FoxTower-MkI | value=89.6% | threshold=85.0% | occurrences=5 | id=ef632e41-95af-46e0-a617-ff7c7c95a536
+2026-08-11 14:25:26,866 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=4 | id=203ea56e-139d-4956-b82c-9ff8c20e7474
+2026-08-11 14:25:36,951 | INFO | OpsWatch stopped
+2026-08-11 14:25:53,768 | INFO | OpsWatch started
+2026-08-11 14:25:53,768 | INFO | Restored 2 open incident(s) from database
+2026-08-11 14:25:54,769 | INFO | CPU: 43.7% | Memory: 90.2% | Disk: 71.9%
+2026-08-11 14:25:54,806 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=5 | id=203ea56e-139d-4956-b82c-9ff8c20e7474
+2026-08-11 14:25:54,819 | INFO | RESOLVED | high_memory | host=FoxTower-MkI | metric=memory_percent | occurrences=5 | id=ef632e41-95af-46e0-a617-ff7c7c95a536
+2026-08-11 14:26:05,832 | INFO | CPU: 44.7% | Memory: 90.4% | Disk: 71.9%
+2026-08-11 14:26:05,852 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=6 | id=203ea56e-139d-4956-b82c-9ff8c20e7474
+2026-08-11 14:26:13,811 | INFO | OpsWatch stopped
+2026-08-11 14:27:57,058 | INFO | OpsWatch started
+2026-08-11 14:27:57,058 | INFO | Restored 1 open incident(s) from database
+2026-08-11 14:27:58,059 | INFO | CPU: 40.5% | Memory: 85.0% | Disk: 71.9%
+2026-08-11 14:27:58,095 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=7 | id=203ea56e-139d-4956-b82c-9ff8c20e7474
+2026-08-11 14:28:04,295 | INFO | OpsWatch stopped
+2026-08-11 14:28:19,477 | INFO | OpsWatch started
+2026-08-11 14:28:19,477 | INFO | Restored 1 open incident(s) from database
+2026-08-11 14:28:20,479 | INFO | CPU: 52.7% | Memory: 85.5% | Disk: 71.9%
+2026-08-11 14:28:20,515 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=8 | id=203ea56e-139d-4956-b82c-9ff8c20e7474
+2026-08-11 14:28:31,528 | INFO | CPU: 44.7% | Memory: 85.7% | Disk: 71.9%
+2026-08-11 14:28:31,550 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=9 | id=203ea56e-139d-4956-b82c-9ff8c20e7474
+2026-08-11 14:28:42,563 | INFO | CPU: 37.5% | Memory: 85.8% | Disk: 71.9%
+2026-08-11 14:28:42,581 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=10 | id=203ea56e-139d-4956-b82c-9ff8c20e7474
+2026-08-11 14:28:43,192 | INFO | OpsWatch stopped
+2026-08-11 14:29:06,555 | INFO | OpsWatch started
+2026-08-11 14:29:06,555 | INFO | Restored 1 open incident(s) from database
+2026-08-11 14:29:07,556 | INFO | CPU: 48.5% | Memory: 86.4% | Disk: 71.9%
+2026-08-11 14:29:07,590 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=11 | id=203ea56e-139d-4956-b82c-9ff8c20e7474
+2026-08-11 14:29:18,602 | INFO | CPU: 34.8% | Memory: 86.7% | Disk: 71.9%
+2026-08-11 14:29:18,608 | INFO | RESOLVED | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=11 | id=203ea56e-139d-4956-b82c-9ff8c20e7474
+2026-08-11 14:29:29,621 | INFO | CPU: 44.1% | Memory: 86.9% | Disk: 71.9%
+2026-08-11 14:29:40,629 | INFO | CPU: 39.2% | Memory: 87.2% | Disk: 71.9%
+2026-08-11 14:29:51,638 | INFO | CPU: 40.0% | Memory: 87.4% | Disk: 71.9%
+2026-08-11 14:30:02,531 | INFO | OpsWatch stopped
+2026-08-11 14:56:59,889 | INFO | OpsWatch started
+2026-08-11 14:57:00,890 | INFO | CPU: 48.4% | Memory: 87.7% | Disk: 72.0%
+2026-08-11 14:57:01,063 | WARNING | OPENED | dns_failure | host=FoxTower-MkI | target=this-does-notexist.invalid | severity=warning | id=8fa81fa9-a295-4d99-b292-e3fe531d4cc9
+2026-08-11 14:57:07,932 | INFO | OpsWatch stopped
+2026-08-11 14:57:30,465 | INFO | OpsWatch started
+2026-08-11 14:57:30,465 | INFO | Restored 1 open incident(s) from database
+2026-08-11 14:57:31,466 | INFO | CPU: 31.6% | Memory: 88.3% | Disk: 72.0%
+2026-08-11 14:57:33,565 | WARNING | OPENED | network_unreachable | host=FoxTower-MkI | target=127.0.0.1:65534 | severity=warning | id=c18a643f-f5ab-4b21-a93d-6b0851c20731
+2026-08-11 14:57:33,576 | INFO | RESOLVED | dns_failure | host=FoxTower-MkI | target=this-does-notexist.invalid | occurrences=1 | id=8fa81fa9-a295-4d99-b292-e3fe531d4cc9
+2026-08-11 14:57:39,555 | INFO | OpsWatch stopped
+2026-08-11 14:57:48,063 | INFO | OpsWatch started
+2026-08-11 14:57:48,063 | INFO | Restored 1 open incident(s) from database
+2026-08-11 14:57:49,064 | INFO | CPU: 41.6% | Memory: 83.9% | Disk: 72.0%
+2026-08-11 14:57:49,138 | INFO | RESOLVED | network_unreachable | host=FoxTower-MkI | target=127.0.0.1:65534 | occurrences=1 | id=c18a643f-f5ab-4b21-a93d-6b0851c20731
+2026-08-11 14:57:58,315 | INFO | OpsWatch stopped
+2026-08-11 15:42:39,660 | INFO | OpsWatch started
+2026-08-11 15:42:40,661 | INFO | CPU: 33.0% | Memory: 93.2% | Disk: 72.0%
+2026-08-11 15:42:40,773 | WARNING | OPENED | process_missing | host=FoxTower-MkI | process=demo_service.py | severity=warning | id=e4cbf40f-3684-4c1f-9159-91be85667000
+2026-08-11 15:42:40,784 | WARNING | OPENED | log_error | host=FoxTower-MkI | log=demo_app.log | matches=12 | severity=warning | id=6b13c752-c196-4a4c-b807-c94e4c6ddeac
+2026-08-11 15:42:51,798 | INFO | CPU: 30.4% | Memory: 93.5% | Disk: 72.0%
+2026-08-11 15:42:51,838 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=2 | id=e4cbf40f-3684-4c1f-9159-91be85667000
+2026-08-11 15:42:51,858 | INFO | RESOLVED | log_error | host=FoxTower-MkI | log=demo_app.log | occurrences=1 | id=6b13c752-c196-4a4c-b807-c94e4c6ddeac
+2026-08-11 15:43:02,870 | INFO | CPU: 34.1% | Memory: 85.8% | Disk: 72.0%
+2026-08-11 15:43:02,929 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=3 | id=e4cbf40f-3684-4c1f-9159-91be85667000
+2026-08-11 15:43:13,941 | INFO | CPU: 42.4% | Memory: 86.2% | Disk: 72.0%
+2026-08-11 15:43:13,986 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=4 | id=e4cbf40f-3684-4c1f-9159-91be85667000
+2026-08-11 15:43:25,000 | INFO | CPU: 27.4% | Memory: 86.4% | Disk: 72.0%
+2026-08-11 15:43:25,071 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=5 | id=e4cbf40f-3684-4c1f-9159-91be85667000
+2026-08-11 15:43:36,083 | INFO | CPU: 28.4% | Memory: 86.6% | Disk: 72.0%
+2026-08-11 15:43:36,138 | INFO | RESOLVED | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=5 | id=e4cbf40f-3684-4c1f-9159-91be85667000
+2026-08-11 15:43:47,151 | INFO | CPU: 28.0% | Memory: 86.7% | Disk: 72.0%
+2026-08-11 15:43:58,198 | INFO | CPU: 28.5% | Memory: 87.1% | Disk: 72.0%
+2026-08-11 15:44:09,063 | INFO | OpsWatch stopped
+2026-08-11 15:44:28,844 | INFO | OpsWatch started
+2026-08-11 15:44:29,845 | INFO | CPU: 35.3% | Memory: 87.7% | Disk: 72.0%
+2026-08-11 15:44:29,892 | WARNING | OPENED | log_error | host=FoxTower-MkI | log=demo_app.log | matches=13 | severity=warning | id=cd8230e5-292e-44fc-9029-fe99e7c1312a
+2026-08-11 15:44:40,904 | INFO | CPU: 28.2% | Memory: 88.0% | Disk: 72.0%
+2026-08-11 15:44:40,942 | INFO | RESOLVED | log_error | host=FoxTower-MkI | log=demo_app.log | occurrences=1 | id=cd8230e5-292e-44fc-9029-fe99e7c1312a
+2026-08-11 15:44:51,955 | INFO | CPU: 27.2% | Memory: 88.3% | Disk: 72.0%
+2026-08-11 15:44:51,986 | WARNING | OPENED | log_error | host=FoxTower-MkI | log=demo_app.log | matches=1 | severity=warning | id=d1fcb705-2d76-475e-a972-df35f25a7cd9
+2026-08-11 15:45:02,999 | INFO | CPU: 31.8% | Memory: 88.4% | Disk: 72.0%
+2026-08-11 15:45:03,028 | INFO | RESOLVED | log_error | host=FoxTower-MkI | log=demo_app.log | occurrences=1 | id=d1fcb705-2d76-475e-a972-df35f25a7cd9
+2026-08-11 15:45:14,041 | INFO | CPU: 33.5% | Memory: 88.8% | Disk: 72.0%
+2026-08-11 15:45:14,079 | WARNING | OPENED | log_error | host=FoxTower-MkI | log=demo_app.log | matches=1 | severity=warning | id=150efc83-dad0-4941-a360-aa14971ca917
+2026-08-11 15:45:25,091 | INFO | CPU: 25.6% | Memory: 88.9% | Disk: 72.0%
+2026-08-11 15:45:25,162 | INFO | RESOLVED | log_error | host=FoxTower-MkI | log=demo_app.log | occurrences=1 | id=150efc83-dad0-4941-a360-aa14971ca917
+2026-08-11 15:45:32,761 | INFO | OpsWatch stopped
+2026-08-11 15:48:57,820 | INFO | OpsWatch started
+2026-08-11 15:48:58,821 | INFO | CPU: 39.2% | Memory: 87.6% | Disk: 72.0%
+2026-08-11 15:48:58,907 | WARNING | OPENED | log_error | host=FoxTower-MkI | log=demo_app.log | matches=15 | severity=warning | id=9d369267-4389-4afe-8b86-c702b1d50283
+2026-08-11 15:49:09,920 | INFO | CPU: 37.6% | Memory: 87.8% | Disk: 72.0%
+2026-08-11 15:49:09,947 | INFO | RESOLVED | log_error | host=FoxTower-MkI | log=demo_app.log | occurrences=1 | id=9d369267-4389-4afe-8b86-c702b1d50283
+2026-08-11 15:49:20,960 | INFO | CPU: 41.3% | Memory: 88.0% | Disk: 72.0%
+2026-08-11 15:49:31,993 | INFO | CPU: 30.0% | Memory: 88.2% | Disk: 72.0%
+2026-08-11 15:49:43,036 | INFO | CPU: 35.3% | Memory: 88.4% | Disk: 72.0%
+2026-08-11 15:49:54,070 | INFO | CPU: 33.1% | Memory: 88.6% | Disk: 72.0%
+2026-08-11 15:50:05,118 | INFO | CPU: 29.0% | Memory: 88.9% | Disk: 72.0%
+2026-08-11 15:50:16,149 | INFO | CPU: 34.9% | Memory: 89.1% | Disk: 72.0%
+2026-08-11 15:50:27,223 | INFO | CPU: 35.6% | Memory: 89.3% | Disk: 72.0%
+2026-08-11 15:50:38,248 | INFO | CPU: 28.8% | Memory: 89.8% | Disk: 72.0%
+2026-08-11 15:50:49,302 | INFO | CPU: 29.0% | Memory: 90.0% | Disk: 72.0%
+2026-08-11 15:51:00,343 | INFO | CPU: 30.5% | Memory: 90.2% | Disk: 72.0%
+2026-08-11 15:51:11,379 | INFO | CPU: 30.1% | Memory: 90.4% | Disk: 72.0%
+2026-08-11 15:51:22,403 | INFO | CPU: 29.1% | Memory: 90.7% | Disk: 72.0%
+2026-08-11 15:51:33,460 | INFO | CPU: 25.8% | Memory: 90.9% | Disk: 72.0%
+2026-08-11 15:51:44,491 | INFO | CPU: 40.0% | Memory: 91.1% | Disk: 72.0%
+2026-08-11 15:51:55,532 | INFO | CPU: 35.7% | Memory: 91.5% | Disk: 72.0%
+2026-08-11 15:52:06,590 | INFO | CPU: 49.6% | Memory: 91.7% | Disk: 72.0%
+2026-08-11 15:52:17,620 | INFO | CPU: 40.8% | Memory: 91.9% | Disk: 72.0%
+2026-08-11 15:52:28,671 | INFO | CPU: 37.2% | Memory: 92.0% | Disk: 72.0%
+2026-08-11 15:52:39,545 | INFO | OpsWatch stopped
+2026-08-11 15:52:40,814 | INFO | OpsWatch started
+2026-08-11 15:52:41,815 | INFO | CPU: 40.0% | Memory: 92.2% | Disk: 72.0%
+2026-08-11 15:52:52,876 | INFO | CPU: 30.9% | Memory: 92.5% | Disk: 72.0%
+2026-08-11 15:52:52,945 | WARNING | OPENED | log_error | host=FoxTower-MkI | log=demo_app.log | matches=1 | severity=warning | id=f6c5df5c-b15e-4dfa-a4f0-176162c255c4
+2026-08-11 15:53:03,958 | INFO | CPU: 45.0% | Memory: 86.3% | Disk: 72.0%
+2026-08-11 15:53:04,005 | INFO | RESOLVED | log_error | host=FoxTower-MkI | log=demo_app.log | occurrences=1 | id=f6c5df5c-b15e-4dfa-a4f0-176162c255c4
+2026-08-11 15:53:07,180 | INFO | OpsWatch stopped
+2026-08-11 15:53:08,261 | INFO | OpsWatch started
+2026-08-11 15:53:09,262 | INFO | CPU: 42.1% | Memory: 86.5% | Disk: 72.0%
+2026-08-11 15:53:11,529 | INFO | OpsWatch stopped
+2026-08-11 15:54:15,149 | INFO | OpsWatch started
+2026-08-11 15:54:16,151 | INFO | CPU: 29.5% | Memory: 88.0% | Disk: 72.0%
+2026-08-11 15:54:16,242 | WARNING | OPENED | log_error | host=FoxTower-MkI | log=demo_app.log | matches=1 | severity=warning | id=0ba8815f-aea5-4afe-87c2-18bf60ae9f46
+2026-08-11 15:54:27,256 | INFO | CPU: 34.0% | Memory: 88.3% | Disk: 72.0%
+2026-08-11 15:54:27,298 | INFO | RESOLVED | log_error | host=FoxTower-MkI | log=demo_app.log | occurrences=1 | id=0ba8815f-aea5-4afe-87c2-18bf60ae9f46
+2026-08-11 15:54:38,312 | INFO | CPU: 28.7% | Memory: 88.5% | Disk: 72.0%
+2026-08-11 15:54:49,369 | INFO | CPU: 29.3% | Memory: 88.7% | Disk: 72.0%
+2026-08-11 15:55:00,406 | INFO | CPU: 37.8% | Memory: 88.9% | Disk: 72.0%
+2026-08-11 15:55:11,440 | INFO | CPU: 43.4% | Memory: 89.2% | Disk: 72.0%
+2026-08-11 15:55:22,498 | INFO | CPU: 34.8% | Memory: 89.4% | Disk: 72.0%
+2026-08-11 15:55:33,534 | INFO | CPU: 36.9% | Memory: 89.7% | Disk: 72.0%
+2026-08-11 15:55:44,573 | INFO | CPU: 45.4% | Memory: 89.8% | Disk: 72.0%
+2026-08-11 15:55:55,612 | INFO | CPU: 46.6% | Memory: 90.1% | Disk: 72.0%
+2026-08-11 15:56:06,645 | INFO | CPU: 35.0% | Memory: 90.4% | Disk: 72.0%
+2026-08-11 15:56:17,695 | INFO | CPU: 32.5% | Memory: 90.7% | Disk: 72.0%
+2026-08-11 15:56:28,731 | INFO | CPU: 44.6% | Memory: 90.8% | Disk: 72.0%
+2026-08-11 15:56:39,772 | INFO | CPU: 36.3% | Memory: 91.1% | Disk: 72.0%
+2026-08-11 15:56:50,810 | INFO | CPU: 29.3% | Memory: 91.3% | Disk: 72.0%
+2026-08-11 15:57:01,856 | INFO | CPU: 38.2% | Memory: 91.3% | Disk: 72.0%
+2026-08-11 15:57:12,892 | INFO | CPU: 35.3% | Memory: 91.4% | Disk: 72.0%
+2026-08-11 15:57:23,934 | INFO | CPU: 41.4% | Memory: 91.8% | Disk: 72.0%
+2026-08-11 15:57:34,965 | INFO | CPU: 37.7% | Memory: 92.0% | Disk: 72.0%
+2026-08-11 15:57:46,002 | INFO | CPU: 30.9% | Memory: 92.1% | Disk: 72.0%
+2026-08-11 15:57:57,036 | INFO | CPU: 41.4% | Memory: 92.4% | Disk: 72.0%
+2026-08-11 15:58:08,080 | INFO | CPU: 41.7% | Memory: 89.2% | Disk: 72.0%
+2026-08-11 15:58:19,119 | INFO | CPU: 43.0% | Memory: 89.4% | Disk: 72.0%
+2026-08-11 15:58:30,180 | INFO | CPU: 34.2% | Memory: 90.0% | Disk: 72.0%
+2026-08-11 15:58:41,218 | INFO | CPU: 39.9% | Memory: 90.2% | Disk: 72.0%
+2026-08-11 15:58:52,278 | INFO | CPU: 35.5% | Memory: 90.3% | Disk: 72.0%
+2026-08-11 15:59:03,315 | INFO | CPU: 30.5% | Memory: 90.6% | Disk: 72.0%
+2026-08-11 15:59:14,344 | INFO | CPU: 30.6% | Memory: 90.9% | Disk: 72.0%
+2026-08-11 15:59:25,386 | INFO | CPU: 42.6% | Memory: 91.1% | Disk: 72.0%
+2026-08-11 15:59:36,420 | INFO | CPU: 33.4% | Memory: 91.4% | Disk: 72.0%
+2026-08-11 15:59:47,459 | INFO | CPU: 34.8% | Memory: 91.6% | Disk: 72.0%
+2026-08-11 15:59:58,515 | INFO | CPU: 37.3% | Memory: 91.9% | Disk: 72.0%
+2026-08-11 16:00:09,575 | INFO | CPU: 25.8% | Memory: 91.9% | Disk: 72.0%
+2026-08-11 16:00:20,619 | INFO | CPU: 27.2% | Memory: 92.0% | Disk: 72.0%
+2026-08-11 16:00:31,666 | INFO | CPU: 26.0% | Memory: 92.4% | Disk: 72.0%
+2026-08-11 16:00:42,739 | INFO | CPU: 37.3% | Memory: 92.6% | Disk: 72.0%
+2026-08-11 16:00:53,790 | INFO | CPU: 33.0% | Memory: 92.8% | Disk: 72.0%
+2026-08-11 16:01:04,852 | INFO | CPU: 30.9% | Memory: 93.0% | Disk: 72.0%
+2026-08-11 16:01:15,901 | INFO | CPU: 42.1% | Memory: 93.3% | Disk: 72.0%
+2026-08-11 16:01:26,959 | INFO | CPU: 35.2% | Memory: 93.5% | Disk: 72.0%
+2026-08-11 16:01:38,010 | INFO | CPU: 34.2% | Memory: 93.8% | Disk: 72.0%
+2026-08-11 16:01:49,051 | INFO | CPU: 38.9% | Memory: 93.9% | Disk: 72.0%
+2026-08-11 16:02:00,080 | INFO | CPU: 31.0% | Memory: 94.2% | Disk: 72.0%
+2026-08-11 16:02:11,120 | INFO | CPU: 37.0% | Memory: 94.5% | Disk: 72.0%
+2026-08-11 16:02:22,152 | INFO | CPU: 36.5% | Memory: 94.7% | Disk: 72.0%
+2026-08-11 16:02:32,399 | INFO | OpsWatch stopped
+2026-08-11 16:02:36,555 | INFO | OpsWatch started
+2026-08-11 16:02:37,556 | INFO | CPU: 31.0% | Memory: 94.7% | Disk: 72.0%
+2026-08-11 16:02:37,626 | WARNING | OPENED | process_missing | host=FoxTower-MkI | process=demo_service.py | severity=warning | id=1eabe211-52d1-4989-a3cd-8d63f665b78e
+2026-08-11 16:02:37,649 | INFO | REMEDIATION SUCCESS | incident=1eabe211-52d1-4989-a3cd-8d63f665b78e | metric=process:demo_service.py | pid=29588 | details=Remediation process started successfully.
+2026-08-11 16:02:48,651 | INFO | CPU: 39.6% | Memory: 95.0% | Disk: 72.0%
+2026-08-11 16:02:48,715 | INFO | RESOLVED | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=1 | id=1eabe211-52d1-4989-a3cd-8d63f665b78e
+2026-08-11 16:02:59,727 | INFO | CPU: 43.8% | Memory: 95.4% | Disk: 72.0%
+2026-08-11 16:03:10,784 | INFO | CPU: 36.9% | Memory: 90.1% | Disk: 72.0%
+2026-08-11 16:03:21,855 | INFO | CPU: 37.9% | Memory: 90.2% | Disk: 72.0%
+2026-08-11 16:03:32,934 | INFO | CPU: 35.3% | Memory: 90.4% | Disk: 72.0%
+2026-08-11 16:03:43,982 | INFO | CPU: 43.5% | Memory: 90.6% | Disk: 72.0%
+2026-08-11 16:03:55,030 | INFO | CPU: 36.7% | Memory: 90.8% | Disk: 72.0%
+2026-08-11 16:04:06,086 | INFO | CPU: 39.9% | Memory: 91.5% | Disk: 72.0%
+2026-08-11 16:04:17,140 | INFO | CPU: 32.8% | Memory: 92.4% | Disk: 72.0%
+2026-08-11 16:04:28,194 | INFO | CPU: 34.1% | Memory: 92.6% | Disk: 72.0%
+2026-08-11 16:04:39,262 | INFO | CPU: 47.1% | Memory: 92.8% | Disk: 72.0%
+2026-08-11 16:04:50,338 | INFO | CPU: 38.9% | Memory: 93.1% | Disk: 72.0%
+2026-08-11 16:05:01,392 | INFO | CPU: 38.5% | Memory: 93.1% | Disk: 72.0%
+2026-08-11 16:05:12,441 | INFO | CPU: 37.2% | Memory: 93.2% | Disk: 72.0%
+2026-08-11 16:05:23,502 | INFO | CPU: 32.6% | Memory: 93.5% | Disk: 72.0%
+2026-08-11 16:05:34,560 | INFO | CPU: 27.8% | Memory: 93.5% | Disk: 72.0%
+2026-08-11 16:05:45,615 | INFO | CPU: 32.2% | Memory: 93.7% | Disk: 72.0%
+2026-08-11 16:05:56,664 | INFO | CPU: 37.9% | Memory: 93.8% | Disk: 72.0%
+2026-08-11 16:06:07,716 | INFO | CPU: 30.0% | Memory: 94.1% | Disk: 72.0%
+2026-08-11 16:06:18,779 | INFO | CPU: 39.3% | Memory: 94.3% | Disk: 72.0%
+2026-08-11 16:06:29,860 | INFO | CPU: 35.4% | Memory: 94.4% | Disk: 72.0%
+2026-08-11 16:06:40,913 | INFO | CPU: 33.3% | Memory: 94.5% | Disk: 72.0%
+2026-08-11 16:06:51,961 | INFO | CPU: 34.2% | Memory: 94.8% | Disk: 72.0%
+2026-08-11 16:07:03,017 | INFO | CPU: 37.6% | Memory: 95.1% | Disk: 72.0%
+2026-08-11 16:07:14,083 | INFO | CPU: 31.6% | Memory: 95.3% | Disk: 72.0%
+2026-08-11 16:07:25,164 | INFO | CPU: 35.9% | Memory: 95.4% | Disk: 72.0%
+2026-08-11 16:07:36,214 | INFO | CPU: 46.0% | Memory: 95.7% | Disk: 72.0%
+2026-08-11 16:07:47,280 | INFO | CPU: 33.5% | Memory: 95.9% | Disk: 72.0%
+2026-08-11 16:07:58,335 | INFO | CPU: 34.7% | Memory: 96.1% | Disk: 72.0%
+2026-08-11 16:08:09,398 | INFO | CPU: 46.4% | Memory: 89.3% | Disk: 72.0%
+2026-08-11 16:08:20,445 | INFO | CPU: 34.6% | Memory: 89.5% | Disk: 72.0%
+2026-08-11 16:08:31,508 | INFO | CPU: 36.3% | Memory: 89.8% | Disk: 72.0%
+2026-08-11 16:08:42,553 | INFO | CPU: 39.0% | Memory: 90.0% | Disk: 72.0%
+2026-08-11 16:08:53,609 | INFO | CPU: 34.0% | Memory: 90.3% | Disk: 72.0%
+2026-08-11 16:09:04,693 | INFO | CPU: 30.6% | Memory: 90.4% | Disk: 72.0%
+2026-08-11 16:09:15,759 | INFO | CPU: 40.3% | Memory: 90.7% | Disk: 72.0%
+2026-08-11 16:09:26,816 | INFO | CPU: 42.8% | Memory: 90.9% | Disk: 72.0%
+2026-08-11 16:09:37,861 | INFO | CPU: 43.2% | Memory: 91.1% | Disk: 72.0%
+2026-08-11 16:09:48,922 | INFO | CPU: 51.9% | Memory: 93.3% | Disk: 72.0%
+2026-08-11 16:09:59,971 | INFO | CPU: 29.9% | Memory: 94.1% | Disk: 72.0%
+2026-08-11 16:10:11,026 | INFO | CPU: 38.6% | Memory: 94.6% | Disk: 72.0%
+2026-08-11 16:10:22,087 | INFO | CPU: 40.8% | Memory: 94.3% | Disk: 72.0%
+2026-08-11 16:10:33,138 | INFO | CPU: 25.6% | Memory: 94.5% | Disk: 72.0%
+2026-08-11 16:10:44,185 | INFO | CPU: 34.6% | Memory: 94.4% | Disk: 72.0%
+2026-08-11 16:10:55,236 | INFO | CPU: 42.8% | Memory: 94.4% | Disk: 72.0%
+2026-08-11 16:11:06,293 | INFO | CPU: 36.2% | Memory: 94.7% | Disk: 72.0%
+2026-08-11 16:11:17,352 | INFO | CPU: 64.9% | Memory: 95.9% | Disk: 72.0%
+2026-08-11 16:11:28,419 | INFO | CPU: 68.4% | Memory: 96.9% | Disk: 72.0%
+2026-08-11 16:11:39,526 | INFO | CPU: 61.3% | Memory: 97.6% | Disk: 72.0%
+2026-08-11 16:11:50,587 | INFO | CPU: 35.1% | Memory: 97.5% | Disk: 72.0%
+2026-08-11 16:12:01,668 | INFO | CPU: 39.8% | Memory: 97.6% | Disk: 72.0%
+2026-08-11 16:12:12,719 | INFO | CPU: 36.8% | Memory: 97.1% | Disk: 72.0%
+2026-08-11 16:12:23,770 | INFO | CPU: 33.4% | Memory: 97.2% | Disk: 72.0%
+2026-08-11 16:12:34,818 | INFO | CPU: 37.4% | Memory: 97.4% | Disk: 72.0%
+2026-08-11 16:12:45,910 | INFO | CPU: 36.3% | Memory: 97.9% | Disk: 72.0%
+2026-08-11 16:12:56,981 | INFO | CPU: 40.1% | Memory: 98.0% | Disk: 72.0%
+2026-08-11 16:13:08,031 | INFO | CPU: 38.2% | Memory: 98.3% | Disk: 72.0%
+2026-08-11 16:13:19,090 | INFO | CPU: 41.9% | Memory: 93.0% | Disk: 72.0%
+2026-08-11 16:13:30,156 | INFO | CPU: 35.8% | Memory: 93.6% | Disk: 72.0%
+2026-08-11 16:13:41,210 | INFO | CPU: 44.2% | Memory: 93.9% | Disk: 72.0%
+2026-08-11 16:13:52,268 | INFO | CPU: 40.2% | Memory: 94.1% | Disk: 72.0%
+2026-08-11 16:14:03,315 | INFO | CPU: 31.7% | Memory: 93.9% | Disk: 72.0%
+2026-08-11 16:14:14,366 | INFO | CPU: 33.3% | Memory: 94.0% | Disk: 72.0%
+2026-08-11 16:14:25,432 | INFO | CPU: 39.4% | Memory: 94.2% | Disk: 72.0%
+2026-08-11 16:14:36,484 | INFO | CPU: 36.2% | Memory: 94.3% | Disk: 72.0%
+2026-08-11 16:14:47,552 | INFO | CPU: 38.7% | Memory: 94.6% | Disk: 72.0%
+2026-08-11 16:14:58,603 | INFO | CPU: 41.5% | Memory: 94.8% | Disk: 72.0%
+2026-08-11 16:15:09,669 | INFO | CPU: 41.5% | Memory: 95.4% | Disk: 72.0%
+2026-08-11 16:15:20,722 | INFO | CPU: 48.7% | Memory: 95.6% | Disk: 72.0%
+2026-08-11 16:15:31,807 | INFO | CPU: 47.9% | Memory: 95.7% | Disk: 72.0%
+2026-08-11 16:15:42,869 | INFO | CPU: 50.6% | Memory: 95.8% | Disk: 72.0%
+2026-08-11 16:15:53,925 | INFO | CPU: 42.3% | Memory: 96.2% | Disk: 72.0%
+2026-08-11 16:16:04,985 | INFO | CPU: 38.3% | Memory: 96.4% | Disk: 72.0%
+2026-08-11 16:16:16,049 | INFO | CPU: 44.9% | Memory: 96.5% | Disk: 72.0%
+2026-08-11 16:16:27,100 | INFO | CPU: 44.3% | Memory: 96.7% | Disk: 72.0%
+2026-08-11 16:16:38,160 | INFO | CPU: 41.5% | Memory: 96.9% | Disk: 72.0%
+2026-08-11 16:16:49,219 | INFO | CPU: 34.6% | Memory: 97.1% | Disk: 72.0%
+2026-08-11 16:17:00,296 | INFO | CPU: 43.7% | Memory: 97.4% | Disk: 72.0%
+2026-08-11 16:17:11,348 | INFO | CPU: 40.1% | Memory: 97.6% | Disk: 72.0%
+2026-08-11 16:17:22,403 | INFO | CPU: 45.9% | Memory: 97.8% | Disk: 72.0%
+2026-08-11 16:17:33,460 | INFO | CPU: 46.1% | Memory: 97.9% | Disk: 72.0%
+2026-08-11 16:17:44,520 | INFO | CPU: 44.0% | Memory: 98.1% | Disk: 72.0%
+2026-08-11 16:17:55,578 | INFO | CPU: 43.5% | Memory: 98.2% | Disk: 72.0%
+2026-08-11 16:18:06,635 | INFO | CPU: 35.6% | Memory: 98.4% | Disk: 72.0%
+2026-08-11 16:18:17,681 | INFO | CPU: 34.1% | Memory: 90.8% | Disk: 72.0%
+2026-08-11 16:18:28,736 | INFO | CPU: 44.4% | Memory: 91.1% | Disk: 72.0%
+2026-08-11 16:18:39,803 | INFO | CPU: 44.0% | Memory: 91.7% | Disk: 72.0%
+2026-08-11 16:18:50,850 | INFO | CPU: 40.3% | Memory: 92.2% | Disk: 72.0%
+2026-08-11 16:19:01,917 | INFO | CPU: 49.3% | Memory: 92.5% | Disk: 72.0%
+2026-08-11 16:19:12,968 | INFO | CPU: 48.2% | Memory: 92.4% | Disk: 72.0%
+2026-08-11 16:19:24,031 | INFO | CPU: 55.6% | Memory: 92.5% | Disk: 72.0%
+2026-08-11 16:19:35,093 | INFO | CPU: 42.3% | Memory: 92.8% | Disk: 72.0%
+2026-08-11 16:19:46,155 | INFO | CPU: 39.1% | Memory: 92.8% | Disk: 72.0%
+2026-08-11 16:19:57,213 | INFO | CPU: 50.3% | Memory: 93.3% | Disk: 72.0%
+2026-08-11 16:20:08,275 | INFO | CPU: 47.5% | Memory: 93.3% | Disk: 72.0%
+2026-08-11 16:20:19,326 | INFO | CPU: 37.9% | Memory: 93.5% | Disk: 72.0%
+2026-08-11 16:20:30,383 | INFO | CPU: 47.2% | Memory: 93.8% | Disk: 72.0%
+2026-08-11 16:20:41,440 | INFO | CPU: 33.5% | Memory: 94.1% | Disk: 72.0%
+2026-08-11 16:20:52,515 | INFO | CPU: 38.3% | Memory: 94.3% | Disk: 72.0%
+2026-08-11 16:21:03,566 | INFO | CPU: 42.6% | Memory: 94.5% | Disk: 72.0%
+2026-08-11 16:21:14,620 | INFO | CPU: 39.3% | Memory: 94.5% | Disk: 72.0%
+2026-08-11 16:21:25,700 | INFO | CPU: 41.9% | Memory: 94.7% | Disk: 72.0%
+2026-08-11 16:21:36,756 | INFO | CPU: 39.2% | Memory: 94.9% | Disk: 72.0%
+2026-08-11 16:21:47,850 | INFO | CPU: 41.1% | Memory: 95.2% | Disk: 72.0%
+2026-08-11 16:21:58,910 | INFO | CPU: 35.7% | Memory: 95.4% | Disk: 72.0%
+2026-08-11 16:22:09,967 | INFO | CPU: 31.7% | Memory: 95.7% | Disk: 72.0%
+2026-08-11 16:22:21,021 | INFO | CPU: 37.5% | Memory: 95.9% | Disk: 72.0%
+2026-08-11 16:22:32,080 | INFO | CPU: 42.9% | Memory: 96.1% | Disk: 72.0%
+2026-08-11 16:22:43,134 | INFO | CPU: 39.7% | Memory: 96.3% | Disk: 72.0%
+2026-08-11 16:22:54,192 | INFO | CPU: 42.2% | Memory: 96.5% | Disk: 72.0%
+2026-08-11 16:23:05,245 | INFO | CPU: 41.0% | Memory: 96.7% | Disk: 72.0%
+2026-08-11 16:23:16,340 | INFO | CPU: 50.1% | Memory: 92.8% | Disk: 72.0%
+2026-08-11 16:23:27,391 | INFO | CPU: 42.7% | Memory: 93.1% | Disk: 72.0%
+2026-08-11 16:23:38,453 | INFO | CPU: 43.0% | Memory: 93.4% | Disk: 72.0%
+2026-08-11 16:23:49,510 | INFO | CPU: 40.7% | Memory: 94.0% | Disk: 72.0%
+2026-08-11 16:24:00,566 | INFO | CPU: 40.4% | Memory: 94.0% | Disk: 72.0%
+2026-08-11 16:24:11,651 | INFO | CPU: 48.8% | Memory: 94.8% | Disk: 72.0%
+2026-08-11 16:24:22,713 | INFO | CPU: 43.9% | Memory: 95.0% | Disk: 72.0%
+2026-08-11 16:24:33,769 | INFO | CPU: 69.9% | Memory: 95.2% | Disk: 72.0%
+2026-08-11 16:24:44,832 | INFO | CPU: 42.0% | Memory: 95.4% | Disk: 72.0%
+2026-08-11 16:24:55,908 | INFO | CPU: 47.8% | Memory: 95.6% | Disk: 72.0%
+2026-08-11 16:25:06,970 | INFO | CPU: 49.5% | Memory: 95.9% | Disk: 72.0%
+2026-08-11 16:25:18,046 | INFO | CPU: 39.8% | Memory: 95.8% | Disk: 72.0%
+2026-08-11 16:25:29,098 | INFO | CPU: 42.0% | Memory: 96.0% | Disk: 72.0%
+2026-08-11 16:25:40,153 | INFO | CPU: 46.3% | Memory: 96.1% | Disk: 72.0%
+2026-08-11 16:25:51,208 | INFO | CPU: 32.9% | Memory: 96.4% | Disk: 72.0%
+2026-08-11 16:26:02,262 | INFO | CPU: 45.2% | Memory: 96.6% | Disk: 72.0%
+2026-08-11 16:26:13,310 | INFO | CPU: 38.7% | Memory: 96.9% | Disk: 72.0%
+2026-08-11 16:26:24,378 | INFO | CPU: 37.7% | Memory: 97.1% | Disk: 72.0%
+2026-08-11 16:26:35,426 | INFO | CPU: 45.8% | Memory: 97.2% | Disk: 72.0%
+2026-08-11 16:26:46,490 | INFO | CPU: 38.0% | Memory: 97.4% | Disk: 72.0%
+2026-08-11 16:26:57,549 | INFO | CPU: 48.9% | Memory: 97.7% | Disk: 72.0%
+2026-08-11 16:27:08,606 | INFO | CPU: 41.0% | Memory: 98.0% | Disk: 72.0%
+2026-08-11 16:27:19,669 | INFO | CPU: 39.6% | Memory: 98.0% | Disk: 72.0%
+2026-08-11 16:27:30,724 | INFO | CPU: 37.8% | Memory: 98.2% | Disk: 72.0%
+2026-08-11 16:27:41,813 | INFO | CPU: 43.7% | Memory: 98.8% | Disk: 72.0%
+2026-08-11 16:27:52,862 | INFO | CPU: 58.6% | Memory: 99.0% | Disk: 72.0%
+2026-08-11 16:27:52,925 | WARNING | OPENED | high_memory | host=FoxTower-MkI | value=99.0% | threshold=99% | severity=warning | id=76c1fc48-be30-4d5c-8b5c-aa4068d7a56e
+2026-08-11 16:28:03,945 | INFO | CPU: 43.6% | Memory: 99.2% | Disk: 72.0%
+2026-08-11 16:28:03,998 | INFO | ACTIVE | high_memory | host=FoxTower-MkI | value=99.2% | threshold=99% | occurrences=2 | id=76c1fc48-be30-4d5c-8b5c-aa4068d7a56e
+2026-08-11 16:28:15,011 | INFO | CPU: 48.1% | Memory: 98.9% | Disk: 72.0%
+2026-08-11 16:28:15,073 | INFO | RESOLVED | high_memory | host=FoxTower-MkI | metric=memory_percent | occurrences=2 | id=76c1fc48-be30-4d5c-8b5c-aa4068d7a56e
+2026-08-11 16:28:26,086 | INFO | CPU: 38.2% | Memory: 91.4% | Disk: 72.0%
+2026-08-11 16:28:37,171 | INFO | CPU: 48.1% | Memory: 91.4% | Disk: 72.0%
+2026-08-11 16:28:48,224 | INFO | CPU: 49.9% | Memory: 91.9% | Disk: 72.0%
+2026-08-11 16:28:59,288 | INFO | CPU: 37.8% | Memory: 92.1% | Disk: 72.0%
+2026-08-11 16:29:10,342 | INFO | CPU: 45.1% | Memory: 92.3% | Disk: 72.0%
+2026-08-11 16:29:21,408 | INFO | CPU: 44.3% | Memory: 92.4% | Disk: 72.0%
+2026-08-11 16:29:32,467 | INFO | CPU: 41.0% | Memory: 93.0% | Disk: 72.0%
+2026-08-11 16:29:43,523 | INFO | CPU: 36.6% | Memory: 93.1% | Disk: 72.0%
+2026-08-11 16:29:54,599 | INFO | CPU: 48.1% | Memory: 92.9% | Disk: 72.0%
+2026-08-11 16:30:05,661 | INFO | CPU: 44.9% | Memory: 93.1% | Disk: 72.0%
+2026-08-11 16:30:16,725 | INFO | CPU: 39.5% | Memory: 93.3% | Disk: 72.0%
+2026-08-11 16:30:27,781 | INFO | CPU: 35.5% | Memory: 93.4% | Disk: 72.0%
+2026-08-11 16:30:38,841 | INFO | CPU: 46.0% | Memory: 94.0% | Disk: 72.0%
+2026-08-11 16:30:49,905 | INFO | CPU: 46.4% | Memory: 94.2% | Disk: 72.0%
+2026-08-11 16:31:00,993 | INFO | CPU: 38.9% | Memory: 94.4% | Disk: 72.0%
+2026-08-11 16:31:12,043 | INFO | CPU: 38.8% | Memory: 94.5% | Disk: 72.0%
+2026-08-11 16:31:23,100 | INFO | CPU: 42.2% | Memory: 94.7% | Disk: 72.0%
+2026-08-11 16:31:34,162 | INFO | CPU: 46.0% | Memory: 94.8% | Disk: 72.0%
+2026-08-11 16:31:45,232 | INFO | CPU: 42.3% | Memory: 95.0% | Disk: 72.0%
+2026-08-11 16:31:56,292 | INFO | CPU: 38.2% | Memory: 95.3% | Disk: 72.0%
+2026-08-11 16:32:07,352 | INFO | CPU: 42.1% | Memory: 95.6% | Disk: 72.0%
+2026-08-11 16:32:18,412 | INFO | CPU: 48.5% | Memory: 95.6% | Disk: 72.0%
+2026-08-11 16:32:29,487 | INFO | CPU: 42.8% | Memory: 96.2% | Disk: 72.0%
+2026-08-11 16:32:40,545 | INFO | CPU: 45.4% | Memory: 96.5% | Disk: 72.0%
+2026-08-11 16:32:51,612 | INFO | CPU: 40.6% | Memory: 96.7% | Disk: 72.0%
+2026-08-11 16:33:02,664 | INFO | CPU: 42.2% | Memory: 96.9% | Disk: 72.0%
+2026-08-11 16:33:13,729 | INFO | CPU: 40.1% | Memory: 97.3% | Disk: 72.0%
+2026-08-11 16:33:24,785 | INFO | CPU: 41.6% | Memory: 84.8% | Disk: 72.0%
+2026-08-11 16:33:35,843 | INFO | CPU: 46.6% | Memory: 85.0% | Disk: 72.0%
+2026-08-11 16:33:46,902 | INFO | CPU: 36.8% | Memory: 85.1% | Disk: 72.0%
+2026-08-11 16:33:57,962 | INFO | CPU: 38.3% | Memory: 85.4% | Disk: 72.0%
+2026-08-11 16:34:09,076 | INFO | CPU: 42.6% | Memory: 85.9% | Disk: 72.0%
+2026-08-11 16:34:20,134 | INFO | CPU: 35.9% | Memory: 86.2% | Disk: 72.0%
+2026-08-11 16:34:31,192 | INFO | CPU: 43.8% | Memory: 86.3% | Disk: 72.0%
+2026-08-11 16:34:42,250 | INFO | CPU: 48.5% | Memory: 86.5% | Disk: 72.0%
+2026-08-11 16:34:53,311 | INFO | CPU: 43.2% | Memory: 86.8% | Disk: 72.0%
+2026-08-11 16:35:04,369 | INFO | CPU: 42.1% | Memory: 86.9% | Disk: 72.0%
+2026-08-11 16:35:15,454 | INFO | CPU: 35.6% | Memory: 87.1% | Disk: 72.0%
+2026-08-11 16:35:26,155 | INFO | OpsWatch started
+2026-08-11 16:35:26,523 | INFO | CPU: 39.0% | Memory: 87.3% | Disk: 72.0%
+2026-08-11 16:35:27,156 | INFO | CPU: 42.3% | Memory: 87.4% | Disk: 72.0%
+2026-08-11 16:35:37,577 | INFO | CPU: 43.5% | Memory: 87.4% | Disk: 72.0%
+2026-08-11 16:35:38,235 | INFO | CPU: 43.7% | Memory: 87.4% | Disk: 72.0%
+2026-08-11 16:35:48,634 | INFO | CPU: 41.1% | Memory: 87.7% | Disk: 72.0%
+2026-08-11 16:35:49,284 | INFO | CPU: 43.4% | Memory: 87.7% | Disk: 72.0%
+2026-08-11 16:35:59,686 | INFO | CPU: 35.8% | Memory: 88.0% | Disk: 72.0%
+2026-08-11 16:36:00,338 | INFO | CPU: 38.7% | Memory: 88.0% | Disk: 72.0%
+2026-08-11 16:36:10,736 | INFO | CPU: 48.5% | Memory: 88.2% | Disk: 72.0%
+2026-08-11 16:36:11,396 | INFO | CPU: 42.4% | Memory: 88.3% | Disk: 72.0%
+2026-08-11 16:36:21,818 | INFO | CPU: 33.6% | Memory: 88.4% | Disk: 72.0%
+2026-08-11 16:36:22,460 | INFO | CPU: 32.7% | Memory: 88.4% | Disk: 72.0%
+2026-08-11 16:36:32,872 | INFO | CPU: 44.0% | Memory: 88.7% | Disk: 72.0%
+2026-08-11 16:36:33,518 | INFO | CPU: 36.9% | Memory: 88.7% | Disk: 72.0%
+2026-08-11 16:36:43,970 | INFO | CPU: 45.5% | Memory: 88.9% | Disk: 72.0%
+2026-08-11 16:36:44,030 | WARNING | OPENED | log_error | host=FoxTower-MkI | log=demo_app.log | matches=1 | severity=warning | id=4b00d005-24da-44c2-b8e3-958fa95d78cd
+2026-08-11 16:36:44,573 | INFO | CPU: 43.5% | Memory: 88.9% | Disk: 72.0%
+2026-08-11 16:36:44,630 | WARNING | OPENED | log_error | host=FoxTower-MkI | log=demo_app.log | matches=1 | severity=warning | id=2b3db0fd-c874-45cd-b9c5-ce68fd035479
+2026-08-11 16:36:45,812 | INFO | EMAIL SENT | event=opened | incident=2b3db0fd-c874-45cd-b9c5-ce68fd035479
+2026-08-11 16:36:55,045 | INFO | CPU: 42.7% | Memory: 89.1% | Disk: 72.0%
+2026-08-11 16:36:55,104 | INFO | RESOLVED | log_error | host=FoxTower-MkI | log=demo_app.log | occurrences=1 | id=4b00d005-24da-44c2-b8e3-958fa95d78cd
+2026-08-11 16:36:56,814 | INFO | CPU: 47.8% | Memory: 89.1% | Disk: 72.0%
+2026-08-11 16:36:56,867 | INFO | RESOLVED | log_error | host=FoxTower-MkI | log=demo_app.log | occurrences=1 | id=2b3db0fd-c874-45cd-b9c5-ce68fd035479
+2026-08-11 16:36:58,281 | INFO | EMAIL SENT | event=resolved | incident=2b3db0fd-c874-45cd-b9c5-ce68fd035479
+2026-08-11 16:37:06,117 | INFO | CPU: 10.6% | Memory: 87.3% | Disk: 72.0%
+2026-08-11 16:37:09,282 | INFO | CPU: 5.5% | Memory: 87.3% | Disk: 72.0%
+2026-08-11 16:37:17,166 | INFO | CPU: 9.7% | Memory: 87.3% | Disk: 72.0%
+2026-08-11 16:37:20,326 | INFO | CPU: 52.8% | Memory: 86.7% | Disk: 72.0%
+2026-08-11 16:37:28,221 | INFO | CPU: 34.7% | Memory: 38.0% | Disk: 72.0%
+2026-08-11 16:37:31,391 | INFO | CPU: 38.1% | Memory: 38.1% | Disk: 72.0%
+2026-08-11 16:37:38,742 | INFO | OpsWatch stopped
+2026-08-11 16:37:42,449 | INFO | CPU: 33.4% | Memory: 38.0% | Disk: 72.0%
+2026-08-11 16:37:42,509 | WARNING | OPENED | process_missing | host=FoxTower-MkI | process=demo_service.py | severity=warning | id=bc7ef7b6-45ad-45dc-bf01-6fd790675949
+2026-08-11 16:37:43,669 | INFO | EMAIL SENT | event=opened | incident=bc7ef7b6-45ad-45dc-bf01-6fd790675949
+2026-08-11 16:37:43,681 | INFO | REMEDIATION SUCCESS | incident=bc7ef7b6-45ad-45dc-bf01-6fd790675949 | metric=process:demo_service.py | pid=13896 | details=Remediation process started successfully.
+2026-08-11 16:37:44,825 | INFO | EMAIL SENT | event=remediation_success | incident=bc7ef7b6-45ad-45dc-bf01-6fd790675949
+2026-08-11 16:37:55,827 | INFO | CPU: 37.1% | Memory: 38.1% | Disk: 72.0%
+2026-08-11 16:37:55,878 | INFO | RESOLVED | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=1 | id=bc7ef7b6-45ad-45dc-bf01-6fd790675949
+2026-08-11 16:37:57,779 | INFO | EMAIL SENT | event=resolved | incident=bc7ef7b6-45ad-45dc-bf01-6fd790675949
+2026-08-11 16:38:08,782 | INFO | CPU: 34.3% | Memory: 38.3% | Disk: 72.0%
+2026-08-11 16:38:19,825 | INFO | CPU: 35.2% | Memory: 38.0% | Disk: 72.0%
+2026-08-11 16:38:30,870 | INFO | CPU: 52.4% | Memory: 39.3% | Disk: 72.0%
+2026-08-11 16:38:41,949 | INFO | CPU: 30.8% | Memory: 39.4% | Disk: 72.0%
+2026-08-11 16:38:53,036 | INFO | CPU: 35.8% | Memory: 39.5% | Disk: 72.0%
+2026-08-11 16:39:04,094 | INFO | CPU: 46.5% | Memory: 39.5% | Disk: 72.0%
+2026-08-11 16:39:15,159 | INFO | CPU: 42.5% | Memory: 39.5% | Disk: 72.0%
+2026-08-11 16:39:26,216 | INFO | CPU: 34.4% | Memory: 39.8% | Disk: 72.0%
+2026-08-11 16:39:37,276 | INFO | CPU: 34.7% | Memory: 39.9% | Disk: 72.0%
+2026-08-11 16:39:48,338 | INFO | CPU: 38.1% | Memory: 39.8% | Disk: 72.0%
+2026-08-11 16:39:59,382 | INFO | CPU: 39.7% | Memory: 39.7% | Disk: 72.0%
+2026-08-11 16:40:03,145 | INFO | OpsWatch stopped
+2026-08-11 16:52:30,501 | INFO | OpsWatch started
+2026-08-11 16:52:31,502 | INFO | CPU: 38.8% | Memory: 40.8% | Disk: 72.0%
+2026-08-11 16:52:31,625 | WARNING | OPENED | process_missing | host=FoxTower-MkI | process=demo_service.py | severity=warning | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 16:52:33,130 | INFO | EMAIL SENT | event=opened | incident=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 16:52:33,143 | INFO | REMEDIATION SUCCESS | incident=3a37b9b5-1188-4d6b-b190-40a5ace22f1b | metric=process:demo_service.py | pid=28888 | details=Remediation process started successfully.
+2026-08-11 16:52:34,310 | INFO | EMAIL SENT | event=remediation_success | incident=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 16:52:45,311 | INFO | CPU: 43.0% | Memory: 40.7% | Disk: 72.0%
+2026-08-11 16:52:45,376 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=2 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 16:52:56,389 | INFO | CPU: 33.9% | Memory: 40.7% | Disk: 72.0%
+2026-08-11 16:52:56,434 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=3 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 16:53:07,448 | INFO | CPU: 39.6% | Memory: 40.7% | Disk: 72.0%
+2026-08-11 16:53:07,515 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=4 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 16:53:18,529 | INFO | CPU: 37.7% | Memory: 40.7% | Disk: 72.0%
+2026-08-11 16:53:18,591 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=5 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 16:53:29,604 | INFO | CPU: 35.8% | Memory: 40.7% | Disk: 72.0%
+2026-08-11 16:53:29,662 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=6 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 16:53:30,440 | INFO | OpsWatch stopped
+2026-08-11 16:57:29,666 | INFO | OpsWatch started
+2026-08-11 16:57:29,666 | INFO | Restored 1 open incident(s) from database
+2026-08-11 16:57:30,667 | INFO | CPU: 34.5% | Memory: 40.8% | Disk: 72.0%
+2026-08-11 16:57:30,771 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=7 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 16:57:41,783 | INFO | CPU: 25.6% | Memory: 40.8% | Disk: 72.0%
+2026-08-11 16:57:41,840 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=8 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 16:57:52,852 | INFO | CPU: 29.0% | Memory: 40.8% | Disk: 72.0%
+2026-08-11 16:57:52,913 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=9 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 16:58:03,926 | INFO | CPU: 28.7% | Memory: 40.8% | Disk: 72.0%
+2026-08-11 16:58:03,972 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=10 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 16:58:14,985 | INFO | CPU: 33.9% | Memory: 40.8% | Disk: 72.0%
+2026-08-11 16:58:15,043 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=11 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 16:58:26,056 | INFO | CPU: 36.5% | Memory: 40.8% | Disk: 72.0%
+2026-08-11 16:58:26,105 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=12 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 16:58:37,117 | INFO | CPU: 42.6% | Memory: 40.9% | Disk: 72.0%
+2026-08-11 16:58:37,181 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=13 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 16:58:48,197 | INFO | CPU: 33.2% | Memory: 40.9% | Disk: 72.0%
+2026-08-11 16:58:48,261 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=14 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 16:58:59,274 | INFO | CPU: 32.3% | Memory: 40.9% | Disk: 72.0%
+2026-08-11 16:58:59,323 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=15 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 16:59:10,336 | INFO | CPU: 32.6% | Memory: 40.9% | Disk: 72.0%
+2026-08-11 16:59:10,386 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=16 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 16:59:21,401 | INFO | CPU: 33.8% | Memory: 40.9% | Disk: 72.0%
+2026-08-11 16:59:21,460 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=17 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 16:59:32,472 | INFO | CPU: 29.6% | Memory: 40.9% | Disk: 72.0%
+2026-08-11 16:59:32,532 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=18 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 16:59:43,545 | INFO | CPU: 32.2% | Memory: 40.9% | Disk: 72.0%
+2026-08-11 16:59:43,601 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=19 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 16:59:54,614 | INFO | CPU: 29.7% | Memory: 40.9% | Disk: 72.0%
+2026-08-11 16:59:54,678 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=20 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 17:00:05,690 | INFO | CPU: 30.8% | Memory: 40.8% | Disk: 72.0%
+2026-08-11 17:00:05,739 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=21 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 17:00:16,752 | INFO | CPU: 31.5% | Memory: 40.8% | Disk: 72.0%
+2026-08-11 17:00:16,820 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=22 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 17:00:27,832 | INFO | CPU: 37.3% | Memory: 40.7% | Disk: 72.0%
+2026-08-11 17:00:27,932 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=23 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 17:00:38,945 | INFO | CPU: 30.2% | Memory: 40.6% | Disk: 72.0%
+2026-08-11 17:00:38,987 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=24 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 17:00:49,999 | INFO | CPU: 41.9% | Memory: 40.7% | Disk: 72.0%
+2026-08-11 17:00:50,054 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=25 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 17:01:01,066 | INFO | CPU: 31.9% | Memory: 40.7% | Disk: 72.0%
+2026-08-11 17:01:01,127 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=26 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 17:01:12,139 | INFO | CPU: 29.6% | Memory: 40.7% | Disk: 72.0%
+2026-08-11 17:01:12,215 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=27 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 17:01:23,227 | INFO | CPU: 37.0% | Memory: 40.7% | Disk: 72.0%
+2026-08-11 17:01:23,292 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=28 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 17:01:34,303 | INFO | CPU: 29.6% | Memory: 40.8% | Disk: 72.0%
+2026-08-11 17:01:34,358 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=29 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 17:01:45,370 | INFO | CPU: 32.0% | Memory: 40.8% | Disk: 72.0%
+2026-08-11 17:01:45,432 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=30 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 17:01:56,445 | INFO | CPU: 42.6% | Memory: 40.8% | Disk: 72.0%
+2026-08-11 17:01:56,491 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=31 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 17:02:07,505 | INFO | CPU: 45.2% | Memory: 40.7% | Disk: 72.0%
+2026-08-11 17:02:07,573 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=32 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 17:02:18,584 | INFO | CPU: 35.8% | Memory: 40.7% | Disk: 72.0%
+2026-08-11 17:02:18,683 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=33 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 17:02:29,692 | INFO | CPU: 31.9% | Memory: 40.8% | Disk: 72.0%
+2026-08-11 17:02:29,735 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=34 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 17:02:40,745 | INFO | CPU: 39.8% | Memory: 40.7% | Disk: 72.0%
+2026-08-11 17:02:40,817 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=35 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 17:02:51,826 | INFO | CPU: 29.7% | Memory: 40.7% | Disk: 72.0%
+2026-08-11 17:02:51,876 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=36 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 17:03:02,885 | INFO | CPU: 39.9% | Memory: 40.6% | Disk: 72.0%
+2026-08-11 17:03:02,942 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=37 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 17:03:13,951 | INFO | CPU: 35.1% | Memory: 40.6% | Disk: 72.0%
+2026-08-11 17:03:14,001 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=38 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 17:03:25,011 | INFO | CPU: 32.2% | Memory: 40.6% | Disk: 72.0%
+2026-08-11 17:03:25,073 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=39 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 17:03:36,082 | INFO | CPU: 41.1% | Memory: 40.6% | Disk: 72.0%
+2026-08-11 17:03:36,136 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=40 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 17:03:46,555 | INFO | OpsWatch stopped
+2026-08-11 17:17:09,770 | INFO | OpsWatch started
+2026-08-11 17:17:09,770 | INFO | Restored 1 open incident(s) from database
+2026-08-11 17:17:10,771 | INFO | CPU: 35.3% | Memory: 42.2% | Disk: 72.1%
+2026-08-11 17:17:10,869 | INFO | RESOLVED | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=40 | id=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 17:17:12,565 | INFO | EMAIL SENT | event=remediation_success | incident=3a37b9b5-1188-4d6b-b190-40a5ace22f1b
+2026-08-11 17:17:23,564 | INFO | CPU: 37.1% | Memory: 42.1% | Disk: 72.1%
+2026-08-11 17:17:34,615 | INFO | CPU: 32.9% | Memory: 42.1% | Disk: 72.1%
+2026-08-11 17:17:34,680 | WARNING | OPENED | process_missing | host=FoxTower-MkI | process=demo_service.py | severity=warning | id=98746d3f-5fcf-43ac-b1bc-8dd1067da07c
+2026-08-11 17:17:35,855 | INFO | EMAIL SENT | event=opened | incident=98746d3f-5fcf-43ac-b1bc-8dd1067da07c
+2026-08-11 17:17:35,867 | INFO | REMEDIATION ATTEMPT STARTED | attempt=1/3 | incident=98746d3f-5fcf-43ac-b1bc-8dd1067da07c | metric=process:demo_service.py | pid=27200 | details=Remediation process started successfully.
+2026-08-11 17:17:46,867 | INFO | CPU: 40.2% | Memory: 42.1% | Disk: 72.1%
+2026-08-11 17:17:46,907 | INFO | RESOLVED | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=1 | id=98746d3f-5fcf-43ac-b1bc-8dd1067da07c
+2026-08-11 17:17:48,659 | INFO | EMAIL SENT | event=remediation_success | incident=98746d3f-5fcf-43ac-b1bc-8dd1067da07c
+2026-08-11 17:17:59,658 | INFO | CPU: 41.2% | Memory: 42.1% | Disk: 72.1%
+2026-08-11 17:18:01,678 | INFO | OpsWatch stopped
+2026-08-11 17:18:20,254 | INFO | OpsWatch started
+2026-08-11 17:18:21,255 | INFO | CPU: 38.0% | Memory: 42.1% | Disk: 72.1%
+2026-08-11 17:18:21,326 | WARNING | OPENED | process_missing | host=FoxTower-MkI | process=demo_service.py | severity=warning | id=b6977154-dfcd-473e-9ff4-6388eb48a0b3
+2026-08-11 17:18:22,594 | INFO | EMAIL SENT | event=opened | incident=b6977154-dfcd-473e-9ff4-6388eb48a0b3
+2026-08-11 17:18:22,607 | INFO | REMEDIATION ATTEMPT STARTED | attempt=1/3 | incident=b6977154-dfcd-473e-9ff4-6388eb48a0b3 | metric=process:demo_service.py | pid=29524 | details=Remediation process started successfully.
+2026-08-11 17:18:33,606 | INFO | CPU: 39.2% | Memory: 42.1% | Disk: 72.1%
+2026-08-11 17:18:33,664 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=2 | id=b6977154-dfcd-473e-9ff4-6388eb48a0b3
+2026-08-11 17:18:44,677 | INFO | CPU: 35.2% | Memory: 42.1% | Disk: 72.1%
+2026-08-11 17:18:44,720 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=3 | id=b6977154-dfcd-473e-9ff4-6388eb48a0b3
+2026-08-11 17:18:55,732 | INFO | CPU: 28.5% | Memory: 42.1% | Disk: 72.1%
+2026-08-11 17:18:55,782 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=4 | id=b6977154-dfcd-473e-9ff4-6388eb48a0b3
+2026-08-11 17:18:55,803 | INFO | REMEDIATION ATTEMPT STARTED | attempt=2/3 | incident=b6977154-dfcd-473e-9ff4-6388eb48a0b3 | metric=process:demo_service.py | pid=13764 | details=Remediation process started successfully.
+2026-08-11 17:19:06,801 | INFO | CPU: 31.4% | Memory: 42.4% | Disk: 72.1%
+2026-08-11 17:19:06,883 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=5 | id=b6977154-dfcd-473e-9ff4-6388eb48a0b3
+2026-08-11 17:19:17,896 | INFO | CPU: 29.4% | Memory: 42.3% | Disk: 72.1%
+2026-08-11 17:19:17,944 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=6 | id=b6977154-dfcd-473e-9ff4-6388eb48a0b3
+2026-08-11 17:19:28,959 | INFO | CPU: 52.1% | Memory: 42.4% | Disk: 72.1%
+2026-08-11 17:19:29,013 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=7 | id=b6977154-dfcd-473e-9ff4-6388eb48a0b3
+2026-08-11 17:19:29,036 | INFO | REMEDIATION ATTEMPT STARTED | attempt=3/3 | incident=b6977154-dfcd-473e-9ff4-6388eb48a0b3 | metric=process:demo_service.py | pid=12996 | details=Remediation process started successfully.
+2026-08-11 17:19:40,036 | INFO | CPU: 39.6% | Memory: 42.4% | Disk: 72.1%
+2026-08-11 17:19:40,116 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=8 | id=b6977154-dfcd-473e-9ff4-6388eb48a0b3
+2026-08-11 17:19:40,128 | ERROR | REMEDIATION EXHAUSTED | incident=b6977154-dfcd-473e-9ff4-6388eb48a0b3 | metric=process:demo_service.py | attempts=3
+2026-08-11 17:19:41,372 | INFO | EMAIL SENT | event=remediation_failure | incident=b6977154-dfcd-473e-9ff4-6388eb48a0b3
+2026-08-11 17:19:52,377 | INFO | CPU: 38.8% | Memory: 42.3% | Disk: 72.1%
+2026-08-11 17:19:52,466 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=9 | id=b6977154-dfcd-473e-9ff4-6388eb48a0b3
+2026-08-11 17:20:03,483 | INFO | CPU: 34.3% | Memory: 42.3% | Disk: 72.1%
+2026-08-11 17:20:03,534 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=10 | id=b6977154-dfcd-473e-9ff4-6388eb48a0b3
+2026-08-11 17:20:14,546 | INFO | CPU: 55.0% | Memory: 42.1% | Disk: 72.1%
+2026-08-11 17:20:14,612 | INFO | ACTIVE | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=11 | id=b6977154-dfcd-473e-9ff4-6388eb48a0b3
+2026-08-11 17:20:25,627 | INFO | CPU: 41.3% | Memory: 42.1% | Disk: 72.1%
+2026-08-11 17:20:25,678 | INFO | RESOLVED | process_missing | host=FoxTower-MkI | process=demo_service.py | occurrences=11 | id=b6977154-dfcd-473e-9ff4-6388eb48a0b3
+2026-08-11 17:20:26,897 | INFO | EMAIL SENT | event=resolved | incident=b6977154-dfcd-473e-9ff4-6388eb48a0b3
+2026-08-11 17:20:37,897 | INFO | CPU: 37.1% | Memory: 42.2% | Disk: 72.1%
+2026-08-11 17:20:48,941 | INFO | CPU: 36.7% | Memory: 42.2% | Disk: 72.1%
+2026-08-11 17:20:59,996 | INFO | CPU: 38.3% | Memory: 42.1% | Disk: 72.1%
+2026-08-11 17:21:11,055 | INFO | CPU: 38.2% | Memory: 42.1% | Disk: 72.1%
+2026-08-11 17:21:22,113 | INFO | CPU: 34.6% | Memory: 42.0% | Disk: 72.1%
+2026-08-11 17:21:33,162 | INFO | CPU: 34.0% | Memory: 42.1% | Disk: 72.1%
+2026-08-11 17:21:44,206 | INFO | CPU: 36.5% | Memory: 42.1% | Disk: 72.1%
+2026-08-11 17:21:55,282 | INFO | CPU: 37.4% | Memory: 42.1% | Disk: 72.1%
+2026-08-11 17:22:06,328 | INFO | CPU: 35.8% | Memory: 41.9% | Disk: 72.1%
+2026-08-11 17:22:17,371 | INFO | CPU: 33.7% | Memory: 41.8% | Disk: 72.1%
+2026-08-11 17:22:28,428 | INFO | CPU: 40.5% | Memory: 41.8% | Disk: 72.1%
+2026-08-11 17:22:39,498 | INFO | CPU: 38.1% | Memory: 41.8% | Disk: 72.1%
+2026-08-11 17:22:50,547 | INFO | CPU: 37.9% | Memory: 41.8% | Disk: 72.1%
+2026-08-11 17:23:01,594 | INFO | CPU: 33.3% | Memory: 41.8% | Disk: 72.1%
+2026-08-11 17:23:12,649 | INFO | CPU: 42.9% | Memory: 42.0% | Disk: 72.1%
+2026-08-11 17:23:23,695 | INFO | CPU: 31.3% | Memory: 41.9% | Disk: 72.1%
+2026-08-11 17:23:34,752 | INFO | CPU: 40.0% | Memory: 41.9% | Disk: 72.1%
+2026-08-11 17:23:45,797 | INFO | CPU: 43.2% | Memory: 41.8% | Disk: 72.1%
+2026-08-11 17:23:56,845 | INFO | CPU: 39.4% | Memory: 42.0% | Disk: 72.1%
+2026-08-11 17:23:57,235 | INFO | OpsWatch stopped
+2026-08-11 18:21:30,985 | INFO | OpsWatch started
+2026-08-11 18:21:31,985 | INFO | CPU: 11.4% | Memory: 35.3% | Disk: 72.1%
+2026-08-11 18:21:38,410 | INFO | OpsWatch stopped
+2026-08-11 19:06:20,118 | INFO | REMEDIATION ATTEMPT STARTED | attempt=1/3 | incident=main-test-incident-001 | metric=process:demo_service.py | pid=1234 | details=Remediation process started successfully.
+2026-08-11 19:06:20,120 | ERROR | REMEDIATION EXHAUSTED | incident=main-test-incident-001 | metric=process:demo_service.py | attempts=3
+2026-08-11 19:06:20,125 | INFO | OpsWatch started
+2026-08-11 19:06:20,125 | INFO | CPU: 10% | Memory: 20% | Disk: 30%
+2026-08-11 19:06:20,125 | WARNING | OPENED | process_missing | host=TestHost | process=demo_service.py | severity=warning | id=main-test-incident-001
+2026-08-11 19:06:20,125 | INFO | OpsWatch stopped
+2026-08-11 19:06:20,127 | INFO | OpsWatch started
+2026-08-11 19:06:20,127 | INFO | CPU: 10% | Memory: 20% | Disk: 30%
+2026-08-11 19:06:20,127 | INFO | ACTIVE | process_missing | host=TestHost | process=demo_service.py | occurrences=2 | id=main-test-incident-001
+2026-08-11 19:06:20,127 | INFO | OpsWatch stopped
+2026-08-11 19:06:20,129 | INFO | OpsWatch started
+2026-08-11 19:06:20,129 | INFO | CPU: 10% | Memory: 20% | Disk: 30%
+2026-08-11 19:06:20,129 | INFO | RESOLVED | process_missing | host=TestHost | process=demo_service.py | occurrences=1 | id=main-test-incident-001
+2026-08-11 19:06:20,129 | INFO | OpsWatch stopped
+2026-08-11 19:11:27,278 | INFO | REMEDIATION ATTEMPT STARTED | attempt=1/3 | incident=main-test-incident-001 | metric=process:demo_service.py | pid=1234 | details=Remediation process started successfully.
+2026-08-11 19:11:27,280 | ERROR | REMEDIATION EXHAUSTED | incident=main-test-incident-001 | metric=process:demo_service.py | attempts=3
+2026-08-11 19:11:27,286 | INFO | OpsWatch started
+2026-08-11 19:11:27,286 | INFO | CPU: 10% | Memory: 20% | Disk: 30%
+2026-08-11 19:11:27,286 | WARNING | OPENED | process_missing | host=TestHost | process=demo_service.py | severity=warning | id=main-test-incident-001
+2026-08-11 19:11:27,286 | INFO | OpsWatch stopped
+2026-08-11 19:11:27,288 | INFO | OpsWatch started
+2026-08-11 19:11:27,288 | INFO | CPU: 10% | Memory: 20% | Disk: 30%
+2026-08-11 19:11:27,288 | INFO | ACTIVE | process_missing | host=TestHost | process=demo_service.py | occurrences=2 | id=main-test-incident-001
+2026-08-11 19:11:27,288 | INFO | OpsWatch stopped
+2026-08-11 19:11:27,289 | INFO | OpsWatch started
+2026-08-11 19:11:27,289 | INFO | CPU: 10% | Memory: 20% | Disk: 30%
+2026-08-11 19:11:27,289 | INFO | RESOLVED | process_missing | host=TestHost | process=demo_service.py | occurrences=1 | id=main-test-incident-001
+2026-08-11 19:11:27,289 | INFO | OpsWatch stopped
